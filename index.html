@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EIA-TRACK | Environmental Management Agency</title>
+  <meta name="description" content="EIA-TRACK — Intelligent EIA Tracking, Monitoring and Compliance System — Environmental Management Agency, Zimbabwe" />
+
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f7f5; }
+    :root {
+      --ema-green: #1a5c2e;
+      --ema-dark: #0f3d1e;
+      --ema-light: #2d8a4e;
+      --ema-gold: #c9a227;
+    }
+    .ema-sidebar { background: linear-gradient(180deg, #0f3d1e 0%, #1a5c2e 100%); }
+    .scrollbar-thin::-webkit-scrollbar { width: 5px; height: 5px; }
+    .scrollbar-thin::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .animate-spin { animation: spin 1s linear infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.5} }
+    .animate-pulse { animation: pulse 2s ease-in-out infinite; }
+    .transition-all { transition: all 0.2s ease; }
+    table { border-collapse: collapse; width: 100%; }
+    th { background: #f9fafb; color: #6b7280; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; padding: 10px 12px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+    td { padding: 10px 12px; font-size: 13px; border-bottom: 1px solid #f3f4f6; }
+    tr:hover td { background: #f9fafb; }
+  </style>
+</head>
+<body>
+  <div id="root">
+    <!-- Inline loading spinner shown before React mounts -->
+    <div style="display:flex;align-items:center;justify-content:center;height:100vh;flex-direction:column;gap:12px;">
+      <div style="width:40px;height:40px;border:3px solid #1a5c2e;border-top-color:transparent;border-radius:50%;animation:spin 1s linear infinite;"></div>
+      <p style="color:#1a5c2e;font-size:14px;">Loading EIA-TRACK…</p>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
